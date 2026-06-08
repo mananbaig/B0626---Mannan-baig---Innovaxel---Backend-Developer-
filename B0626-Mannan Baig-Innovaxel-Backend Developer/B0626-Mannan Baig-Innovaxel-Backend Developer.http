@@ -1,0 +1,6 @@
+@B0626_Mannan_Baig_Innovaxel_Backend_Developer_HostAddress = http://localhost:5240
+
+GET {{B0626_Mannan_Baig_Innovaxel_Backend_Developer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
